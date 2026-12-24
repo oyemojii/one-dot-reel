@@ -1,0 +1,9 @@
+{
+  "name": "one-dot-reel-project",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A one-dot reel made with the one-dot-reel skill",
+  "dependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

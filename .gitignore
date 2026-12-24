@@ -1,0 +1,9 @@
+node_modules/
+frames/
+shots/
+out/
+audio/
+cues.json
+*.mp4
+*.log
+__pycache__/
